@@ -1,9 +1,26 @@
 Railsアプリの作り方
 
-1. rails new ・・・
+1. railsフレームワークの作成
+　rails new　コマンドで作成する。
+　rails new フォルダ名 --database=postgresql
+　でRORアプリのひな型を作成する。
+　作成したらgit init、create、add、commit、push　する。
 
-2.
+2.therubyracer（Gemfile）の設定
+　Rails内部で動作するjavascriptの実行環境を設定する。
+　Gemfileの下記箇所のコメントを外す
+　・変更前
+　　# gem 'therubyracer', platforms: :ruby
+　・変更後
+　　 gem 'therubyracer', platforms: :ruby
 
+3.bundle installの実行
+　Gemfileを更新したら必ずbundle installを実行する。
+　その後git commitする。
+
+4.DBの設定
+　
+　
 3.ルーティングの設定
 　config/routes.rbファイルでルーティングの設定を行う。
 　get _ＵＲＬ_ ('/top')　=> _コントローラ名#アクション名_（'home#top')
