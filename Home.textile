@@ -39,7 +39,12 @@ Railsアプリの作り方
 　　vagrantfileのポートフォワード設定（railsは3000番、シナトラは4567番）
 　　config.vm.network "forwarded_port", guest: 3000, host: 3000
 
-　
+6.Controller/Viewの作成
+　コントローラーは、httpのリクエストを処理し、viewに引き渡す。
+
+
+
+
 3.ルーティングの設定
 　config/routes.rbファイルでルーティングの設定を行う。
 　get _ＵＲＬ_ ('/top')　=> _コントローラ名#アクション名_（'home#top')
