@@ -1,9 +1,10 @@
 Railsアプリの作り方
 
 1. railsフレームワークの作成
-　rails new　コマンドで作成する。
-　rails new フォルダ名 --database=postgresql
-　でRORアプリのひな型を作成する。
+　rails new　コマンドでRORアプリのひな型を作成する。
+　・コマンド
+　　rails new フォルダ名 --database=postgresql
+　
 　作成したらgit init、create、add、commit、push　する。
 
 2.therubyracer（Gemfile）の設定
@@ -19,7 +20,23 @@ Railsアプリの作り方
 　その後git commitする。
 
 4.DBの設定
+　開発環境用DBを作成する。
+　　開発作業用DB　：　フォルダ名_development
+　　テスト用DB　：　フォルダ名_test
+　本番環境用DB（フォルダ名_production）はHerokuでのみ用いられるので作成しない。
 　
+　・コマンド
+　　create db rails_app_development
+　　create db rails_app_test
+
+5.Rails serverの起動
+　Railsサーバを起動してWEBアプリの動作を確認する。
+　・コマンド（WEBサーバ起動）
+　　bin/rails server -b 0.0.0.0
+
+　Host OSのWEBブラウザでhttp://localhost:3000にアクセスして確認できる。
+　うまくいかない場合は、vagrantfileの設定を確認する。
+
 　
 3.ルーティングの設定
 　config/routes.rbファイルでルーティングの設定を行う。
