@@ -35,7 +35,9 @@ Railsアプリの作り方
 　　bin/rails server -b 0.0.0.0
 
 　Host OSのWEBブラウザでhttp://localhost:3000にアクセスして確認できる。
-　うまくいかない場合は、vagrantfileの設定を確認する。
+　うまくいかない場合は、vagrantfileのport forwardの設定を確認する。
+　　vagrantfileのポートフォワード設定（railsは3000番、シナトラは4567番）
+　　config.vm.network "forwarded_port", guest: 3000, host: 3000
 
 　
 3.ルーティングの設定
