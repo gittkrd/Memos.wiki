@@ -1,13 +1,15 @@
-Railsアプリの作り方
 
-1. railsフレームワークの作成
+#1. railsフレームワークの作成
 　rails new　コマンドでRORアプリのひな型を作成する。
-　・コマンド
-　　rails new フォルダ名 --database=postgresql
-　
+
+　・コマンド　　
+
+|* rails new フォルダ名 --database=postgresql |* |
+
+
 　作成したらgit init、create、add、commit、push　する。
 
-2.therubyracer（Gemfile）の設定
+2.　therubyracer（Gemfile）の設定
 　Rails内部で動作するjavascriptの実行環境を設定する。
 　Gemfileの下記箇所のコメントを外す
 　・変更前
