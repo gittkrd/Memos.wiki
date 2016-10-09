@@ -1,8 +1,8 @@
-
+##ホームページ
+ブートストラップホームーページ[http://getbootstrap.com]    
 
 
 ##グリッドシステム
-ブートストラップホームーページ[http://getbootstrap.com]
 
 id="header" id="footer"でヘッダ、フッタを設定   
 class="row"を設定すると、中のdivでcol-smとかを使えるようになる。    
@@ -31,8 +31,6 @@ col-sm-6の横にcol-xs-6とあるが、アプリの画面幅を小さくした�
     <script src="http://code.jquery.com/jquery.js"></script>
     <script src="js/bootstrap.min.js"></script>
   </body>
-
-
 ```
 
-##レスポンシブWEBデザイン
+##tableのスタイリング
