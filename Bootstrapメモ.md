@@ -40,18 +40,26 @@ col-sm-6の横にcol-xs-6とあるが、アプリの画面幅を小さくした�
 ```
 
 ##tableのスタイリング
-class="table"　でいけてるテーブルになる。
+tableタブにclass設定をすることでイケてるテーブル表示にすることができる。
+` <table class="table table-striped table-bordered table-hover table-condensed">
+table : イケてるテーブル表示になる    
+table-striped : 奇数行と偶数行で色をかえてくれる    
+table-bordered : 枠線を入れてくれる   
+table-hover : マウスオーバーで色をかえてくれる    
+table-condensed : テーブルを圧縮して小さく表示してくれる    
 
+` <td class="warning">
+対象のテーブルデータだけ色を変えてくれる。     
 
 ```
   <div class="container" style="padding:20px 0">
-    <table>
+    <table class="table table-striped table-bordered table-hover table-condensed">
       <thead>
         <tr><th>ID</th><th>Score</th></tr>
       </thead>
       <tbody>
         <tr><td>@taghchi</td><td>200</td></tr>
-        <tr><td>@miho</td><td>300</td></tr>
+        <tr><td class="warning">@miho</td><td>300</td></tr>
       </tbody>
     </table>
   </div>
