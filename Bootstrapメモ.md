@@ -65,3 +65,70 @@ table-condensed : テーブルを圧縮して小さく表示してくれる
     </table>
   </div>
 ```
+
+
+##tab
+
+
+#17 tooltip,popover
+  tooltipを使うとマウスオーバーすると説明を出すことができる。    
+  popoverはマウスクリックで説明がでるようにする。    
+  jqueryで書く。    
+```
+    <script>
+      $(function() {
+        $("[data-toggle=tooltip]").tooltip({
+          placement: 'bottom'
+        });
+        $("[data-toggle=popover]").popover();
+      });
+    </script>
+```
+
+#18 カルーセル   
+  スライドパネルのこと。   
+  ネットスーパーのグルグル画面みたいなやつ。      
+  bootstrapにサンプルコードがあるのでそこからコピーして使うとよい。    
+  http://getbootstrap.com/javascript/    
+
+  インディケータ（スライドが何枚目かを示すもの）を入れる。     
+　その後に画像の情報を入れて、その後にナビゲーションのコントロール（右と左の矢印）を書く、という手順で作る。     
+
+
+```
+<div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
+  <!-- Indicators -->
+  <ol class="carousel-indicators">
+    <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
+    <li data-target="#carousel-example-generic" data-slide-to="1"></li>
+    <li data-target="#carousel-example-generic" data-slide-to="2"></li>
+  </ol>
+
+  <!-- Wrapper for slides -->
+  <div class="carousel-inner" role="listbox">
+    <div class="item active">
+      <img src="..." alt="...">
+      <div class="carousel-caption">
+        ...
+      </div>
+    </div>
+    <div class="item">
+      <img src="..." alt="...">
+      <div class="carousel-caption">
+        ...
+      </div>
+    </div>
+    ...
+  </div>
+
+  <!-- Controls -->
+  <a class="left carousel-control" href="#carousel-example-generic" role="button" data-slide="prev">
+    <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+    <span class="sr-only">Previous</span>
+  </a>
+  <a class="right carousel-control" href="#carousel-example-generic" role="button" data-slide="next">
+    <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+    <span class="sr-only">Next</span>
+  </a>
+</div>
+```
