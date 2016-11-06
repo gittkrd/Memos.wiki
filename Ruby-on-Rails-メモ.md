@@ -64,3 +64,16 @@ notes_controller.rb
 <%= link_to note.title, note_path(note.id) %>
 <% end %>
 ```
+
+* Webサービスの根幹をなす７つのアクション    
+
+|CRUD|アクション|用途|
+|:--:|:--:|:--:|
+|Create(作成）|new|新規作成画面|
+||create|作成・保存|
+|Read（取得）|index|一覧表示画面|
+||show|詳細表示画面|
+|Update(更新）|edit|更新画面|
+||update|更新・保存|
+|Delete（削除）|destroy|削除|
+
