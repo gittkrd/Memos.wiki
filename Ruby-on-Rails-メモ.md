@@ -34,14 +34,31 @@ Verbは4種類。
 * 詳細ページへのルーティング   
 ルーティングのURL部分は「/note/:id」というように、idの前に:をつけて指定する。（:はシンボルではない）    
 また名前付きルートは「as:'名前'」というハッシュを用いて自分で名前を付けることもできる。   
-
 routes.rbの中身   
 ` get '/notes/:id' => 'notes#show', as:'note' `     
  
 * テーブルからのデータ取得（findメソッド）    
 idを使ってテーブルからデータを取得するにはfindメソッドを使う。     
 findの引数に取り出したいデータのidを渡し、「モデル名.find(id番号)」で、テーブルからデータを取り出せる。      
-
 例）idが1のNoteインスタンス（データ）を取得する場合    
-   ` @note = Note.find(1)   `    
-とする。
+  ` @note = Note.find(1)   `      
+例）DBからidが1のレコードを取得する     
+notes_controller.rb
+  ``` 
+  def show
+    @note = Note.find(params[:id]) 
+  end
+  ```
+* 詳細ページへのリンク    
+詳細ページのリンクはid部分を書き換えて下記のように書き換えることができる。    
+（2行目のnote.idのところ）    
+```
+<% @notes.each do |note| %>
+<%= link_to note.title, "/notes/#{note.id}" %>
+<% end %>
+```
+```
+<% @notes.each do |note| %>
+<%= link_to note.title, note_path(note.id) %>
+<% end %>
+```
