@@ -1,4 +1,6 @@
-
+##HTMLのフォームの入力値の取得
+* formの値はparamsというハッシュから取得できる。    
+　params[:title]とか。
 
 ##DBとの連携
 * hirb はrails consoleの画面を見やすくしてくれるgem   
