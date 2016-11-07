@@ -77,3 +77,46 @@ notes_controller.rb
 ||update|更新・保存|
 |Delete（削除）|destroy|削除|
 
+* Railsアプリケーションの仕組み     
+
+1. ブラウザからURLにアクセス
+2. ルーティングテーブルでアクションを選択（routes.rbのルーティング。bin/rake routesコマンドで確認）    
+3. コントローラがモデルやビューに処理を指示（コントローラファイル）。
+4. モデルがDBからデータを取得、更新、削除、等の処理
+5. ビューがブラウザに結果の表示
+
+独り言     
+　PHPでは       
+  controllerがブラウザからアクセスしてきたときに、modelの処理やviwesの画面を呼び出していた。（require,includeやら。）       
+　テキストフォームに入力した値の取得してmodelに渡す、とか。       
+　あと、ボタンを押したときのif文とか          
+　modelは関数を集めたファイルで1ファイルのみ      
+  viewsはcontrollerからincludeで呼び出されるhtmlで書かれたファイル。       
+
+
+* クエリ形式でのデータ取得     
+http://www.rubylife.jp/rails/controller/index6.html    
+クエリ形式でパラメータを渡すことができて、以下のようなURL。     
+` ttp://localhost:3000/travels/show?upper=35&lower=10 `
+URLの最後に「?」続けて「パラメータ名＝値」を記述する。     
+複数ある場合は「&」でつなげる。     
+```
+class TravelsController < ApplicationController
+  def show
+    render :text => "upper = #{params[:upper]}, lower = #{params[:lower]}"
+  end
+end
+```
+web画面には     
+「upper = 40, lower = 21」と表示される。   
+
+* renderについて     
+http://railsdoc.com/references/render
+　使い方     
+` render オプション `
+render :text なら文字列を表示する。    
+オプションはいっぱい。     
+
+
+
+
