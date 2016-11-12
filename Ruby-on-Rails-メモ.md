@@ -117,6 +117,10 @@ http://railsdoc.com/references/render
 render :text なら文字列を表示する。    
 オプションはいっぱい。     
 
+##メソッド
+* content_tagメソッド
+http://blog.livedoor.jp/sasata299/archives/51309025.html    
+
 
 
 
