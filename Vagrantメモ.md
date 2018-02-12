@@ -99,3 +99,22 @@ Vagrant.configure("2") do |config|
   # SHELL
 ```
 
+5. vagrant upで起動  
+起動してみたけどエラー発生。  
+どうもHashicorpにログインが必要らしい。めんどいのでやめた。
+
+```
+$ vagrant up
+Bringing machine 'default' up with 'virtualbox' provider...
+==> default: Box 'bento/ubuntu-14.04' could not be found. Attempting to find and install...
+    default: Box Provider: virtualbox
+    default: Box Version: >= 0
+The box 'bento/ubuntu-14.04' could not be found or
+could not be accessed in the remote catalog. If this is a private
+box on HashiCorp's Atlas, please verify you're logged in via
+`vagrant login`. Also, please double-check the name. The expanded
+URL and error message are shown below:
+
+URL: ["https://atlas.hashicorp.com/bento/ubuntu-14.04"]
+Error: The requested URL returned error: 404 Not Found
+```
